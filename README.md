@@ -76,4 +76,4 @@ provisioned with `forge install --demo-site`.
 
 ## License
 
-All rights reserved — BitMandiri (zfamsz).
+All rights reserved — BitMandiri ([zfamsz](https://github.com/zfamsz)).
