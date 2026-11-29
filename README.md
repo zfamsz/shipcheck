@@ -76,4 +76,4 @@ provisioned with `forge install --demo-site`.
 
 ## License
 
-All rights reserved — BitMandiri (Anis Sulfahmi).
+All rights reserved — BitMandiri (zfamsz).
