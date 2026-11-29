@@ -2,7 +2,7 @@
 
 **Last updated: 29 November 2026**
 **App:** ShipCheck — Release Confidence for Jira (Atlassian Forge app)
-**Developer:** BitMandiri (Anis Sulfahmi, "famsz")
+**Developer:** BitMandiri ([zfamsz](https://github.com/zfamsz))
 **Support contact:** zfamsz.id@gmail.com
 
 ## What ShipCheck does
