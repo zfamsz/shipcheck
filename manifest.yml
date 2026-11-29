@@ -1,0 +1,43 @@
+# Forge app manifest — ShipCheck (Codegeist 2026)
+# Docs: https://developer.atlassian.com/platform/forge/manifest/
+# NOTE: app.id is assigned by `forge register` / the `forge create` flow.
+# Replace the placeholder below with the real app ID before deploying.
+modules:
+  jira:issuePanel:
+    - key: shipcheck-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: ShipCheck
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  jira:projectPage:
+    - key: shipcheck-project-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: ShipCheck — Release Confidence
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    # Confluence v2 scopes (the app calls only the v2 API now — see the
+    # note on createReleaseNotes in src/resolvers/index.js). The old v1
+    # scopes (read:confluence-space.summary, write:confluence-content,
+    # read:confluence-content.summary) were removed with the v1 calls.
+    - read:space:confluence
+    - write:page:confluence
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/f54acf00-933d-45ff-9744-31ac1483497f
