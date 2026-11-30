@@ -40,6 +40,9 @@ For judges and testers: use the installation link from the Developer
 Console (Distribution → Sharing) for the production environment. The app
 is distributed via installation link, not via the Atlassian Marketplace.
 
+Requires an Atlassian Cloud site with Jira, Confluence, and Bitbucket —
+the app reads live context from all three.
+
 ## Demo
 
 Try it on the demo site: https://one-atlas-feuz.atlassian.net — open an
