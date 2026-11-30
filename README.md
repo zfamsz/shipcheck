@@ -40,6 +40,12 @@ For judges and testers: use the installation link from the Developer
 Console (Distribution → Sharing) for the production environment. The app
 is distributed via installation link, not via the Atlassian Marketplace.
 
+## Demo
+
+Try it on the demo site: https://one-atlas-feuz.atlassian.net — open an
+epic (for example MOBL-4, which scored 53/100) to see the Ship
+Confidence panel in action.
+
 ## Develop
 
 ```bash
