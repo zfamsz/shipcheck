@@ -21,7 +21,7 @@ epic.
 - **Live scoring** (no hardcoded demo data):
   - % of child issues Done (weight 40)
   - Open blockers (weight 25)
-  - Linked Confluence spec / release-notes page exists (weight 20)
+  - Linked Confluence spec/release-notes page exists (weight 20)
   - Linked Bitbucket PRs all merged (weight 15)
 - **Real write action**: creates a Confluence release-notes page from the
   epic's completed issues (Confluence REST API v2) and links it back to
