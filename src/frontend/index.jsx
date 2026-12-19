@@ -111,9 +111,13 @@ function EpicPanel({ epicKey, onCreated }) {
         ShipCheck — {data.epicKey}: {data.summary}
       </Heading>
       <Text>
-        Ship confidence: <Strong>{data.score}/100</Strong> ({data.status})
+        Ship confidence: <Strong>{data.score}/100</Strong> ({data.status}){' '}
+        <Lozenge appearance={scoreTone(data.score)}>{data.verdict || ''}</Lozenge>
       </Text>
       <ProgressBar value={data.score / 100} appearance={scoreTone(data.score)} />
+      {data.nextSteps && data.nextSteps.length > 0 && (
+        <Text>Next: {data.nextSteps.join(' · ')}</Text>
+      )}
       {data.checks.map((check) => (
         <CheckRow key={check.key} check={check} />
       ))}
