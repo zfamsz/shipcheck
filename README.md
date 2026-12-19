@@ -37,7 +37,7 @@ npm test
 
 *Project page: every epic in the project, scored the same way.*
 
-![Release notes page created in Confluence from the epic](docs/gallery/release-notes.png)
+![Release notes page created in Confluence from the epic](docs/gallery/release-notes.jpg)
 
 *One click creates the Confluence release-notes page and links it back.*
 
