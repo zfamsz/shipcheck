@@ -13,15 +13,44 @@ of exactly what is still missing. One click creates the missing Confluence
 release-notes page from the epic's finished work and links it back to the
 epic.
 
+## Judge path
+
+- **1 minute:** watch the live demo video — https://youtu.be/sYbW83C58Nw
+  (recorded in a real Jira site, not slides).
+- **5 minutes:** read the gallery below, then `src/scoring.js` — the whole
+  scoring engine is one pure, unit-tested module.
+- **15 minutes:** install via the Developer Console sharing link from the
+  submission, open any epic, and click "Create release notes in
+  Confluence". Or run the tests yourself:
+
+```bash
+npm test
+```
+
+## Gallery
+
+![ShipCheck panel on a Jira epic: score, verdict and per-check checklist](docs/gallery/panel.png)
+
+*Issue panel: Ship Confidence score with the pass/fail checklist behind it.*
+
+![ShipCheck project page listing every epic with its score](docs/gallery/project-page.png)
+
+*Project page: every epic in the project, scored the same way.*
+
+![Release notes page created in Confluence from the epic](docs/gallery/release-notes.png)
+
+*One click creates the Confluence release-notes page and links it back.*
+
 ## Features
 
-- **Jira issue panel** on epics: score, per-check pass/fail list, and a
+- **Jira issue panel** on epics: score, READY / ALMOST / NOT READY verdict,
+  next steps, per-check pass/fail list, and a
   "Create release notes" button.
 - **Jira project page**: every epic in the project with its score.
 - **Live scoring** (no hardcoded demo data):
   - % of child issues Done (weight 40)
   - Open blockers (weight 25)
-  - Linked Confluence spec/release-notes page exists (weight 20)
+  - Linked Confluence spec / release-notes page exists (weight 20)
   - Linked Bitbucket PRs all merged (weight 15)
 - **Real write action**: creates a Confluence release-notes page from the
   epic's completed issues (Confluence REST API v2) and links it back to
@@ -39,15 +68,6 @@ epic.
 For judges and testers: use the installation link from the Developer
 Console (Distribution → Sharing) for the production environment. The app
 is distributed via installation link, not via the Atlassian Marketplace.
-
-Requires an Atlassian Cloud site with Jira, Confluence, and Bitbucket —
-the app reads live context from all three.
-
-## Demo
-
-Try it on the demo site: https://one-atlas-feuz.atlassian.net — open an
-epic (for example MOBL-4, which scored 53/100) to see the Ship
-Confidence panel in action.
 
 ## Develop
 
